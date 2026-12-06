@@ -241,7 +241,7 @@ func TestRunStopsOnARuleThatCouldNotDoItsWork(t *testing.T) {
 
 		failures, err := process.NewProcessor([]rule.Rule{
 			seen{code: "DL0001"},
-			halts{seen: seen{code: "DL0002"}, at: tc.at, shown: &shown},
+			halts{code: "DL0002", at: tc.at, shown: &shown},
 		}).Run(instructions)
 		if !errors.Is(err, errHalted) || failures != nil {
 			t.Errorf("%s: %v, %v; want the rule's error and no failure", name, failures, err)
