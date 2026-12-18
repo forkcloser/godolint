@@ -16,7 +16,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 )
 
 // ErrTestGeneration is the base error for test generation failures.

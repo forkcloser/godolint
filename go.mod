@@ -4,9 +4,9 @@ go 1.27.0
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/forkcloser/go-xos v1.0.0-rc.1
 	github.com/moby/buildkit v0.35.2
 	github.com/mycophonic/primordium v0.15.1
+	go.farcloser.world/xos v1.0.0-rc.1.0.20261218041943-1ef59e0080c0
 	go.yaml.in/yaml/v4 v4.0.0
 	mvdan.cc/sh/v3 v3.15.0
 )
