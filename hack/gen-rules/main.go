@@ -11,7 +11,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 )
 
 // ErrRuleGeneration is the base error for rule generation failures.

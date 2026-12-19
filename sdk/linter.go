@@ -7,7 +7,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 
 	"github.com/forkcloser/godolint/internal/config"
 	"github.com/forkcloser/godolint/internal/parser"

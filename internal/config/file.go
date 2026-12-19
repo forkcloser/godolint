@@ -10,9 +10,8 @@ import (
 	"slices"
 	"strings"
 
+	"go.farcloser.world/xos"
 	"go.yaml.in/yaml/v4"
-
-	"github.com/forkcloser/go-xos"
 
 	"github.com/forkcloser/godolint/internal/rule"
 )

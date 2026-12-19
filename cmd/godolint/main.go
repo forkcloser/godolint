@@ -14,8 +14,7 @@ import (
 
 	"github.com/alecthomas/kong"
 	"github.com/mycophonic/primordium/app/logger"
-
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 
 	"github.com/forkcloser/godolint/internal/config"
 	"github.com/forkcloser/godolint/internal/parser"

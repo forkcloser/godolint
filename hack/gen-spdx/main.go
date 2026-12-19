@@ -11,7 +11,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/forkcloser/go-xos"
+	"go.farcloser.world/xos"
 )
 
 // ErrGeneration is the base error of a failed generation.
