@@ -1,0 +1,13 @@
+description: "A Dockerfile linter in Go: hadolint's rules, configuration file, ignore pragmas and JSON output, as a command and as a Go package"
+homepage: "https://godolint.forkcloser.org/"
+topics:
+  - cli
+  - docker
+  - dockerfile
+  - dockerfile-linter
+  - go
+  - golang
+  - hadolint
+  - linter
+  - shellcheck
+  - static-analysis
