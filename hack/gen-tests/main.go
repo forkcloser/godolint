@@ -160,7 +160,7 @@ func generate(dir string, report io.Writer) error {
 			return fmt.Errorf("%w: a case asserts the code %q, which is no rule's", ErrTestGeneration, ruleCode)
 		}
 
-		if _, err := xos.Stat(strings.ToLower(ruleCode) + "_impl.go"); err != nil {
+		if _, err := os.Stat(strings.ToLower(ruleCode) + "_impl.go"); err != nil {
 			left[ruleCode+": the rule has no implementation"] += len(read[ruleCode])
 
 			continue

@@ -346,7 +346,7 @@ func Find() (string, bool) {
 	candidates = append(candidates, under(home, hidden)...)
 
 	for _, candidate := range candidates {
-		if info, err := xos.Stat(candidate); err == nil && info.Mode().IsRegular() {
+		if info, err := os.Stat(candidate); err == nil && info.Mode().IsRegular() {
 			return candidate, true
 		}
 	}
