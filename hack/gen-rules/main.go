@@ -97,7 +97,7 @@ func main() {
 		// The "taint" is the maintainer's own hadolint checkout, and the code
 		// is regex-constrained to DL\d+ — no traversal is possible.
 		// #nosec G703 -- dev-only codegen; path derives from a regex-matched rule code.
-		if _, err := xos.Stat(implFile); err == nil {
+		if _, err := os.Stat(implFile); err == nil {
 			rules[idx].Implemented = true
 		}
 	}
@@ -441,7 +441,7 @@ func generateImplementation(rule RuleMetadata) error {
 	filename := strings.ToLower(rule.Code) + "_impl.go"
 
 	// Check if implementation already exists
-	if _, err := xos.Stat(filename); err == nil {
+	if _, err := os.Stat(filename); err == nil {
 		return nil // File exists, don't overwrite
 	}
 
